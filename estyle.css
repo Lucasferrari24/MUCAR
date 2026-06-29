@@ -1,0 +1,220 @@
+body{
+font-family: Arial, sans-serif;
+background:#f5f5f5;
+margin:0;
+padding:40px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+background:#fff;
+display:flex;
+align-items:flex-start;
+gap:40px;
+padding:40px;
+border-radius:12px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+/* IMAGEN */
+
+.image{
+flex:1;
+}
+
+.image img{
+width:100%;
+max-width:550px;
+border-radius:10px;
+display:block;
+}
+
+/* INFORMACIÓN */
+
+.info{
+flex:1;
+max-width:500px;
+}
+
+h1{
+margin-top:0;
+margin-bottom:20px;
+color:#333;
+}
+
+.datos-compra{
+font-size:18px;
+margin-bottom:20px;
+color:#333;
+}
+
+.datos-compra p{
+margin:10px 0;
+}
+
+/* BOTÓN COMPRAR */
+
+.comprar-btn{
+display:inline-block;
+padding:14px 35px;
+font-size:22px;
+text-decoration:none;
+color:#000;
+background:#fff;
+border:3px solid #000;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+.comprar-btn:hover
+
+.comprar-btn:focus{
+outline:3px solid #005fcc;
+outline-offset:3px;
+}
+
+/* FORMULARIO */
+
+#formularioPedido{
+margin-top:30px;
+}
+
+#formularioPedido h2{
+font-size:24px;
+margin-bottom:20px;
+color:#333;
+}
+
+form{
+margin-top:10px;
+}
+
+.campo{
+margin-bottom:15px;
+}
+
+label{
+display:block;
+font-size:16px;
+font-weight:bold;
+margin-bottom:5px;
+color:#222;
+}
+
+input,
+select{
+width:100%;
+padding:10px 12px;
+font-size:16px;
+border:1px solid #999;
+border-radius:6px;
+box-sizing:border-box;
+}
+
+input:focus,
+select:focus{
+outline:3px solid #005fcc;
+outline-offset:2px;
+}
+
+.fila{
+display:flex;
+gap:15px;
+}
+
+.fila .campo{
+flex:1;
+}
+
+/* BOTÓN ENVIAR */
+
+.enviar-btn{
+width:100%;
+padding:12px;
+margin-top:10px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:#000;
+color:#fff;
+}
+
+.enviar-btn:hover{
+opacity:.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:900px){
+
+
+body{
+    padding:20px;
+}
+
+.container{
+    flex-direction:column;
+    padding:25px;
+}
+
+.image img{
+    max-width:100%;
+}
+
+.info{
+    max-width:100%;
+}
+
+.fila{
+    flex-direction:column;
+    gap:0;
+}
+
+h1{
+    font-size:30px;
+}
+
+.comprar-btn{
+    width:100%;
+}
+
+}
+
+.cantidad-container{
+margin:25px 0;
+}
+
+.cantidad-container label{
+display:block;
+margin-bottom:10px;
+font-size:18px;
+font-weight:bold;
+}
+
+.contador{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.contador button{
+width:45px;
+height:45px;
+border:none;
+border-radius:8px;
+font-size:24px;
+cursor:pointer;
+background:#000;
+color:#fff;
+}
+
+.contador input{
+width:80px;
+text-align:center;
+font-size:20px;
+font-weight:bold;
+padding:10px;
+}

@@ -1,0 +1,100 @@
+{
+  "name": "MUCAR 1.",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "mucar-leads",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [-400, 0],
+      "id": "e53b7fe9-821e-47d3-977f-6453a8613bf3",
+      "name": "Webhook",
+      "webhookId": "c7ce3a54-99fb-468f-a6aa-644679a8bc60"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "16Y9KP09CNm77Kif_qViRoUzMq3lEoY4LxIQha9kwwB8",
+          "mode": "list",
+          "cachedResultName": "MUCAR PRUEBA",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/16Y9KP09CNm77Kif_qViRoUzMq3lEoY4LxIQha9kwwB8/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "PEDIDOS",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "NOMBRE Y APELLIDO":  "={{ $json.body.nombre }}",
+            "DNI / PASAPORTE":    "={{ $json.body.dni }}",
+            "DIRECCION":          "={{ $json.body.direccion }}",
+            "CORREO ELECTRONICO": "={{ $json.body.mail }}",
+            "TELEFONO":           "={{ $json.body.telefono }}",
+            "PROVINCIA":          "={{ $json.body.provincia }}",
+            "CIUDAD":             "={{ $json.body.ciudad }}",
+            "CODIGO POSTAL":      "={{ $json.body.cp }}",
+            "PRODUCTO":           "={{ $json.body.producto }}",
+            "CANTIDAD":           "={{ $json.body.cantidad }}",
+            "COND IVA":           "={{ $json.body.iva }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            { "id": "NOMBRE Y APELLIDO",  "displayName": "NOMBRE Y APELLIDO",  "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "DNI / PASAPORTE",    "displayName": "DNI / PASAPORTE",    "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "DIRECCION",          "displayName": "DIRECCION",          "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "CORREO ELECTRONICO", "displayName": "CORREO ELECTRONICO", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "TELEFONO",           "displayName": "TELEFONO",           "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "PROVINCIA",          "displayName": "PROVINCIA",          "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "CIUDAD",             "displayName": "CIUDAD",             "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "CODIGO POSTAL",      "displayName": "CODIGO POSTAL",      "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "PRODUCTO",           "displayName": "PRODUCTO",           "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "CANTIDAD",           "displayName": "CANTIDAD",           "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "COND IVA",           "displayName": "COND IVA",           "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true, "removed": false }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [-192, 0],
+      "id": "bf332b2d-ea24-4f27-a492-0b9f3b2141dd",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "sRV9mCKt5CFP2vKz",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [{ "node": "Append row in sheet", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "325975d0-381d-42d5-bbf6-4ed27f161984",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "74a627977c92a49bbb2cfebe3c992fdd84af745332656e629abb9f775b8bf88f"
+  },
+  "nodeGroups": [],
+  "id": "XWPyLgHccntHJ1HA",
+  "tags": []
+}
