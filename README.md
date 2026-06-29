@@ -1,6 +1,15 @@
-# Sistema automatizado de pedidos — MUCAR
+# Tecnoteca Rosario - IA para la automatización 1C 2026
+## Grupo RCP Automatizaciones - Proyecto final
+### Integrantes:
+- Ludmila Goytea
+- Pablo
+- Martin Mino
+- Lucas Ferrari
+## Cliente: MUCAR - Movimiento de Unidad de Ciegos y Amblíopes de Rosario
 
-**Movimiento de Unidad de Ciegos y Amblíopes de Rosario**
+---
+
+# Sistema automatizado de pedidos — MUCAR
 
 ---
 
