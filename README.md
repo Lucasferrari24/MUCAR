@@ -2,8 +2,8 @@
 ## Grupo RCP Automatizaciones - Proyecto final
 ### Integrantes:
 - Ludmila Goytea
-- Pablo
-- Martin Mino
+- Pablo Uccelli
+- Martin Mena
 - Lucas Ferrari
 ## Cliente: MUCAR - Movimiento de Unidad de Ciegos y Amblíopes de Rosario
 
